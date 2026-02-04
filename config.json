@@ -1,0 +1,9 @@
+{
+  "name": "file-manager",
+  "version": "1.0.0",
+  "description": "Manage and organize files for OpenClaw agents",
+  "settings": {
+    "enabled": true,
+    "debug": false
+  }
+}
